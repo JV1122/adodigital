@@ -101,21 +101,21 @@ export default function App() {
 
       <p className="mt-4 text-lg leading-8 text-[#4c5661]">
         <strong className="text-[#20252b]">Numero de Oficio:</strong><p>
-        019102950200/CD/0287/2026</p>
+        019101950200/CD/1287/2026</p>
       </p>
 
       <p className="mt-4 text-lg leading-8 text-[#4c5661]">
         <strong className="text-[#20252b]">Nombre, Denominación o razón social:</strong><p>
-        CONSTRUCCION PROFESIONAL HALO DIM SA DE CV</p>
+        JOB EFRAIN CAMARILLO RAMIREZ</p>
       </p>
 
       <p className="mt-4 text-lg leading-8 text-[#4c5661]">
         <strong className="text-[#20252b]">Fecha del documento:</strong>&nbsp;
-        2026-06-05
+        2026-12-08
       </p>
       <p className="mt-4 text-lg leading-8 text-[#4c5661]">
         <strong className="text-[#20252b]">RFC o RP:</strong>&nbsp;
-        A0189686106
+        Y4053575108
       </p>
       <p style={{
     fontFamily: "Open Sans, Arial, sans-serif",
@@ -139,7 +139,7 @@ export default function App() {
       </p>
       <p className="mt-4 text-lg leading-8 text-[#4c5661]">
         <strong className="text-[#20252b]">Nombre completo:</strong>&nbsp;
-        MARIELI ILSENE QUEZADA YAÑEZ
+        ZULEMA ELI VALDEZ VELAZQUEZ
       </p>
     </div>
 
